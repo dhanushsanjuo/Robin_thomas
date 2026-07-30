@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Robin Thomas — Mortgage Broker & Advisor | SmartNest Mortgage</title>
+<meta name="description" content="Meet Robin Thomas, a licensed mortgage broker (NMLS #2453986) connecting Houston-area homebuyers to 120+ lending partners for home purchase, refinance, and investment property loans.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --obsidian:#ffffff;
+    --plaster:#171512;
+    --plaster-dim:#5c574c;
+    --brass:#ab8552;
+    --brass-bright:#8a6a3f;
+    --hair: rgba(23,21,18,0.1);
+    --cream: #faf8f4;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{ scroll-behavior:smooth; overflow-x:hidden; }
+  html,body{ height:100%; }
+  body{
+    background:var(--obsidian);
+    color:var(--plaster);
+    font-family:'Inter', sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{ background:var(--brass); color:#fff; }
+  a{ color:inherit; text-decoration:none; }
+  ul{ list-style:none; }
+  img{ max-width:100%; display:block; }
+  button{ font-family:inherit; cursor:pointer; }
+
+  :focus-visible{ outline:2px solid var(--brass); outline-offset:3px; }
+
+  .container{ max-width:1180px; margin:0 auto; padding:0 48px; }
+  @media (max-width:700px){ .container{ padding:0 24px; } }
+
+  .hero .container{ max-width:none; margin:0; padding:0; }
+
+  .eyebrow-label{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--brass-bright);
+    margin-bottom:14px;
+    display:block;
+  }
+
+  h1.display, h2.display{
+    font-family:'Fraunces', serif;
+    font-weight:300;
+    letter-spacing:-0.01em;
+    color:var(--plaster);
+  }
+  h1.display{ font-size:clamp(28px, 3.2vw, 48px); line-height:1.35; padding-bottom:12px; max-width:700px; }
+  h2.display{ font-size:clamp(26px, 3.4vw, 42px); line-height:1.12; }
+  h1.display em, h2.display em{ font-style:normal; color:inherit; font-weight:inherit; }
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px; letter-spacing:0.08em; text-transform:uppercase;
+    padding:15px 26px; border-radius:3px;
+    transition:all 0.25s ease; border:1px solid transparent;
+  }
+  .btn-primary{ background:var(--plaster); color:#fff; }
+  .btn-primary:hover{ background:var(--brass-bright); }
+  .btn-secondary{ background:transparent; color:var(--plaster); border-color:var(--hair); }
+  .btn-secondary:hover{ border-color:var(--plaster); }
+  .btn-row{ display:none; gap:16px; flex-wrap:wrap; align-items:center; }
+
+  /* ---------- header & navigation ---------- */
+  header{
+    position:fixed; top:0; left:0; right:0;
+    z-index:50;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:24px 48px;
+    background:rgba(255,255,255,0.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid transparent;
+    transition:border-color 0.3s;
+  }
+  header.scrolled{ border-bottom-color:var(--hair); }
+  @media (max-width:700px){ header{ padding:20px 24px; } }
+
+  .left-cluster{ display:flex; align-items:center; gap:44px; }
+
+  .logo-block{ display:flex; flex-direction:column; line-height:1; }
+  .logo-block .logo-name{
+    font-family:'Fraunces', serif; font-weight:700; font-size:19px;
+    letter-spacing:0.01em; color:var(--plaster); text-transform:uppercase;
+  }
+  .logo-block .logo-name + .logo-name{ margin-top:2px; }
+  .logo-block .logo-role{
+    margin-top:7px; font-family:'IBM Plex Mono', monospace; font-size:9px;
+    font-weight:500; letter-spacing:0.06em; text-transform:uppercase;
+    color:var(--brass-bright); max-width:150px; line-height:1.3;
+  }
+  .logo-block .logo-nmls{
+    margin-top:4px; font-family:'IBM Plex Mono', monospace; font-size:9px;
+    font-weight:500; letter-spacing:0.04em; color:var(--plaster-dim);
+  }
+
+  /* Navigation Styles */
+  .nav-menu{ display:flex; gap:40px; align-items:center; }
+  .nav-item{ position:relative; }
+  
+  .nav-link{
+    font-size:12px; letter-spacing:0.1em; text-transform:uppercase;
+    color:#000; opacity:0.75; transition:opacity 0.3s; font-family:'IBM Plex Mono', monospace;
+    display:flex; align-items:center; gap:6px;
+    padding:8px 0;
+  }
+  .nav-link:hover{ opacity:1; }
+
+  .nav-arrow{
+    width:0; height:0;
+    border-left:3px solid transparent;
+    border-right:3px solid transparent;
+    border-top:4px solid currentColor;
+    transition:transform 0.3s;
+  }
+
+  .nav-item.dropdown-parent:hover .nav-arrow{ transform:rotate(180deg); }
+
+  /* Dropdown Menu */
+  .dropdown-menu{
+    position:absolute; top:100%; left:0; margin-top:12px;
+    background:var(--obsidian); border:1px solid var(--hair);
+    border-radius:4px; box-shadow:0 8px 24px rgba(0,0,0,0.08);
+    min-width:200px; opacity:0; visibility:hidden;
+    transition:all 0.3s cubic-bezier(0.16,1,0.3,1);
+    transform:translateY(-10px);
+    z-index:100;
+  }
+
+  .nav-item.dropdown-parent:hover .dropdown-menu{
+    opacity:1; visibility:visible; transform:translateY(0);
+  }
+
+  .dropdown-menu a{
+    display:block; padding:12px 20px;
+    font-size:12px; letter-spacing:0.08em; text-transform:uppercase;
+    font-family:'IBM Plex Mono', monospace;
+    color:var(--plaster); opacity:0.75;
+    transition:all 0.2s;
+  }
+
+  .dropdown-menu a:hover{
+    opacity:1; background:var(--cream);
+  }
+
+  .dropdown-menu a:first-child{ padding-top:16px; }
+  .dropdown-menu a:last-child{ padding-bottom:16px; }
+
+  .header-cta{ margin-left:auto; }
+
+  @media (max-width:980px){ 
+    .nav-menu{ display:none; } 
+    .header-cta{ display:none; }
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative; height:100svh; min-height:640px;
+    display:flex; flex-direction:column; justify-content:center;
+    padding:0; overflow:hidden; background:var(--obsidian);
+  }
+  @media (max-width:700px){ .hero{ padding:0; } }
+  .hero-bg{ position:absolute; inset:0; z-index:0; }
+  .hero-bg img{
+    position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 35%;
+    opacity:0; transition:opacity 1.5s ease-in-out;
+  }
+  .hero-bg img.is-active{ opacity:1; }
+  .hero-bg-overlay{ position:absolute; inset:0; z-index:1; background:rgba(0,0,0,0.55); }
+  .hero-content{ position:relative; z-index:2; width:100%; }
+  .hero-text{ max-width:660px; margin-top:0; margin-left:0; padding-left:48px; }
+  @media (max-width:700px){ .hero-text{ padding-left:24px; } }
+  .hero-sub p{ max-width:460px; font-size:15px; color:rgba(255,255,255,0.82); line-height:1.7; margin-top:18px; }
+  .hero .eyebrow-label{ color:#e8c99a; }
+  .hero h1.display{ color:#ffffff; }
+  .hero-actions{ margin-top:32px; display:none; }
+
+  .reveal{ opacity:0; transform:translateY(28px); animation:rise 1s cubic-bezier(.16,1,.3,1) forwards; }
+  .reveal.d1{ animation-delay:0.15s; }
+  .reveal.d2{ animation-delay:0.3s; }
+  .reveal.d3{ animation-delay:0.45s; }
+  @keyframes rise{ to{ opacity:1; transform:translateY(0); } }
+
+  .char-word{ display:inline-block; white-space:nowrap; }
+  .char-mask{ display:inline-block; overflow-x:visible; overflow-y:hidden; vertical-align:bottom; line-height:1.05; padding-bottom:0.28em; margin-bottom:-0.28em; }
+  .char-mask .char{ display:inline-block; transform:translateY(-110%); opacity:0; animation:charSlideDown 0.9s cubic-bezier(.16,1,.3,1) forwards; will-change:transform, opacity; }
+  .char-space{ display:inline-block; width:0.28em; }
+  @keyframes charSlideDown{ to{ transform:translateY(0); opacity:1; } }
+
+  @media (prefers-reduced-motion:reduce){
+    .reveal{ animation:none; opacity:1; transform:none; }
+    .char-mask .char{ animation:none; opacity:1; transform:none; }
+  }
+
+  /* ---------- shared section scaffolding ---------- */
+  .section{ padding:96px 0; }
+  @media (max-width:700px){ .section{ padding:64px 0; } }
+  .section-head{ max-width:620px; margin-bottom:56px; }
+  @media (max-width:700px){ .section-head{ margin-bottom:36px; } }
+  p.lede{ margin-top:16px; font-size:15px; color:var(--plaster-dim); line-height:1.7; max-width:480px; }
+  .section-alt{ background:var(--cream); }
+  .section-rule{ border-top:1px solid var(--hair); }
+
+  /* ---------- trust bar ---------- */
+  .trust-bar{ padding:40px 0; }
+  .trust-bar-compact{
+    padding:32px 0; border-top:none;
+    background:#000000;
+  }
+  .trust-bar-compact .trust-item .trust-figure{ color:#ffffff; }
+  .trust-bar-compact .trust-item .trust-label{ color:rgba(255,255,255,0.6); }
+  .trust-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:32px; text-align:left; }
+  @media (max-width:820px){ .trust-grid{ grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:480px){ .trust-item .trust-figure.trust-figure-nmls{ font-size:16px; } }
+  .trust-item .trust-figure{ font-family:'Fraunces', serif; font-weight:400; font-size:clamp(24px,2.6vw,32px); color:var(--plaster); line-height:1; white-space:nowrap; }
+  .trust-item .trust-figure.trust-figure-nmls{ font-size:clamp(18px,1.9vw,24px); }
+  .trust-item .trust-label{ margin-top:8px; font-family:'IBM Plex Mono', monospace; font-size:10.5px; letter-spacing:0.08em; text-transform:uppercase; color:var(--plaster-dim); }
+
+  /* ---------- loan programs ---------- */
+  .program-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  @media (max-width:820px){ .program-grid{ grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:560px){ .program-grid{ grid-template-columns:1fr; } }
+  .program-card{ background:var(--obsidian); padding:36px 32px; display:flex; flex-direction:column; border:1px solid var(--hair); border-radius:4px; transition:background 0.25s, border-color 0.25s, box-shadow 0.25s; }
+  .program-card:hover{ background:var(--cream); border-color:var(--brass); box-shadow:0 8px 24px rgba(23,21,18,0.06); }
+  .program-card .program-index{ font-family:'IBM Plex Mono', monospace; font-size:11px; letter-spacing:0.08em; color:var(--brass-bright); margin-bottom:18px; }
+  .program-card h3{ font-family:'Fraunces', serif; font-weight:500; font-size:19px; margin-bottom:10px; color:var(--plaster); }
+  .program-card p{ font-size:13.5px; line-height:1.65; color:var(--plaster-dim); flex-grow:1; }
+  .program-card .program-link{ margin-top:20px; font-family:'IBM Plex Mono', monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--plaster); display:inline-flex; align-items:center; gap:6px; }
+  .program-card .program-link span{ transition:transform 0.25s; }
+  .program-card:hover .program-link span{ transform:translateX(4px); }
+
+  /* ---------- loan programs: pinned horizontal-scroll gallery ---------- */
+  .programs-scroll{ position:relative; background:var(--obsidian); }
+  .programs-pin{
+    height:100vh; min-height:520px;
+    display:flex; flex-direction:column;
+    padding-top:96px; padding-bottom:28px;
+    overflow:hidden;
+  }
+  .programs-pin .section-head{ padding:0 48px; margin-bottom:24px; flex-shrink:0; }
+  .program-track{
+    flex:1 1 auto; min-height:0;
+    display:flex; align-items:center; gap:20px; padding:0 48px;
+    will-change:transform;
+  }
+  .program-track .program-card{
+    flex:0 0 300px; width:300px; height:auto;
+    padding:32px 28px; justify-content:flex-start; overflow:hidden;
+  }
+  .program-track .program-card .program-link{ margin-top:24px; }
+  .program-progress-track{
+    margin:20px 48px 0; height:2px; background:var(--hair); border-radius:2px; overflow:hidden; flex-shrink:0;
+  }
+  .program-progress-fill{
+    height:100%; width:0%; background:var(--brass); border-radius:2px;
+    transform-origin:left center; transition:width 0.05s linear;
+  }
+  @media (max-width:700px){
+    .programs-pin .section-head{ padding:0 24px; }
+    .program-track{ padding:0 24px; gap:16px; }
+    .program-track .program-card{ flex-basis:260px; width:260px; padding:24px 20px; }
+    .program-progress-track{ margin:16px 24px 0; }
+  }
+  /* Below the pin breakpoint, the fallback is native swipe scroll, so hide the JS-driven progress line */
+  @media (max-width:899px){
+    .program-progress-track{ display:none; }
+  }
+  /* Below the pin breakpoint, fall back to a plain swipeable row — no JS pinning */
+  @media (max-width:899px){
+    .programs-pin{ height:auto; padding:96px 0; overflow-x:auto; -webkit-overflow-scrolling:touch; scroll-snap-type:x proximity; }
+    .program-track{ transform:none !important; }
+    .program-track .program-card{ height:auto; min-height:380px; scroll-snap-align:start; }
+  }
+  @media (prefers-reduced-motion:reduce){
+    .programs-pin{ height:auto; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+    .program-track{ transform:none !important; }
+  }
+
+  /* ---------- why choose us (pinned, scroll-revealed) ---------- */
+  .whyus-pin-section{
+    position:relative;
+    background:
+      linear-gradient(rgba(250,248,244,0.90), rgba(250,248,244,0.90)),
+      url('https://images.unsplash.com/photo-1757924461488-ef9ad0670978?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+  }
+  .whyus-pin{
+    height:100svh; min-height:560px; overflow:hidden;
+    display:flex; align-items:flex-start;
+    padding-top:132px; padding-bottom:28px; box-sizing:border-box;
+  }
+  .whyus-wrap{ display:grid; grid-template-columns:0.9fr 1.1fr; gap:56px; align-items:start; width:100%; }
+  @media (max-width:820px){ .whyus-wrap{ grid-template-columns:1fr; gap:28px; } }
+  .whyus-wrap .section-head{ margin-bottom:0; }
+  .whyus-wrap .section-head h2.display{ font-size:clamp(22px, 2.6vw, 34px); line-height:1.2; }
+  .whyus-wrap .section-head p.lede{ margin-top:12px; font-size:13.5px; line-height:1.6; }
+
+  .whyus-list{ display:flex; flex-direction:column; }
+  .whyus-item{
+    padding:12px 0;
+    display:flex; gap:18px; align-items:flex-start;
+    opacity:0; transform:translateY(20px);
+  }
+  .whyus-item .whyus-index{ font-family:'IBM Plex Mono', monospace; font-size:11px; letter-spacing:0.08em; color:var(--brass-bright); padding-top:3px; flex-shrink:0; }
+  .whyus-item h3{ font-family:'Fraunces', serif; font-weight:500; font-size:16px; margin-bottom:5px; color:var(--plaster); }
+  .whyus-item p{ font-size:13px; line-height:1.55; color:var(--plaster-dim); max-width:440px; }
+
+  .whyus-progress-track{ display:flex; gap:8px; margin-top:22px; }
+  .whyus-progress-dot{ width:28px; height:2px; background:var(--hair); border-radius:2px; overflow:hidden; position:relative; }
+  .whyus-progress-dot .fill{ position:absolute; inset:0; background:var(--brass); width:0%; transition:width 0.05s linear; }
+
+  @media (max-width:820px){
+    /* Below the pin breakpoint: plain stacked list, no pin/scrub */
+    .whyus-pin{ height:auto; padding:64px 0 64px; }
+    .whyus-item{ opacity:1; transform:none; padding:16px 0; border-top:1px solid var(--hair); }
+    .whyus-item:last-child{ border-bottom:1px solid var(--hair); }
+    .whyus-progress-track{ display:none; }
+  }
+  @media (prefers-reduced-motion:reduce){
+    .whyus-item{ opacity:1; transform:none; }
+    .whyus-progress-track{ display:none; }
+  }
+
+  /* ---------- service areas ---------- */
+  /* Pinned in place while CTA banner slides over it (GSAP ScrollTrigger, JS-driven). Needs its own
+     stacking context so it stays beneath the CTA banner (z-index:2) once GSAP switches it to fixed. */
+  .areas-bg{ position:relative; z-index:1; }
+  .areas-wrap{ display:grid; grid-template-columns:1.1fr 1fr; gap:64px; align-items:center; }
+  @media (max-width:820px){ .areas-wrap{ grid-template-columns:1fr; gap:32px; } }
+  .areas-list{ display:flex; flex-direction:column; justify-content:center; }
+  .areas-list li{ display:flex; align-items:baseline; justify-content:space-between; padding:16px 0; font-family:'Fraunces', serif; font-size:19px; }
+  .areas-list li:first-child{ padding-top:0; }
+  .areas-list li .area-tag{ font-family:'IBM Plex Mono', monospace; font-size:10px; letter-spacing:0.08em; text-transform:uppercase; color:var(--brass-bright); }
+
+  /* Fit this section's content to a single screen instead of stacking large section padding */
+  .section-fit{ min-height:100vh; display:flex; flex-direction:column; justify-content:center; padding:64px 0; }
+  @media (max-width:700px){ .section-fit{ min-height:auto; padding:56px 0; } }
+
+  /* ---------- section fade-up on scroll ---------- */
+  .fade-up-section{ opacity:0; transform:translateY(36px); transition:opacity 0.8s cubic-bezier(.16,1,.3,1), transform 0.8s cubic-bezier(.16,1,.3,1); }
+  .fade-up-section.in-view{ opacity:1; transform:translateY(0); }
+  @media (prefers-reduced-motion:reduce){
+    .fade-up-section{ opacity:1; transform:none; transition:none; }
+  }
+
+  /* ---------- about teaser ---------- */
+  .about-teaser{ display:grid; grid-template-columns:1.15fr 0.85fr; gap:56px; align-items:center; }
+  @media (max-width:820px){ .about-teaser{ grid-template-columns:1fr; gap:32px; } }
+  .about-portrait{ display:block; width:auto; height:auto; max-width:100%; max-height:68vh; object-fit:contain; margin:0 auto; background:var(--cream); border:1px solid var(--hair); order:2; }
+  @media (max-width:820px){ .about-portrait{ order:0; width:100%; max-width:420px; max-height:none; margin:0 auto; } }
+  .about-copy{ order:1; }
+  @media (max-width:820px){ .about-copy{ order:0; } }
+  .about-copy h2.display{ font-size:clamp(22px, 2.6vw, 34px); margin-bottom:12px !important; }
+  .about-copy p{ font-size:13.5px; line-height:1.6; color:var(--plaster-dim); margin-bottom:12px; max-width:520px; }
+  .about-copy .btn-row-static{ display:flex; gap:16px; margin-top:12px; flex-wrap:wrap; }
+
+  /* ---------- process ---------- */
+  .process-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:48px; }
+  @media (max-width:820px){ .process-grid{ grid-template-columns:1fr; gap:36px; } }
+  .process-step .process-index{ font-family:'Fraunces', serif; font-size:15px; color:var(--brass-bright); border:1px solid var(--brass); width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; margin-bottom:20px; }
+  .process-step h3{ font-family:'Fraunces', serif; font-weight:500; font-size:19px; margin-bottom:10px; }
+  .process-step p{ font-size:13.5px; line-height:1.65; color:var(--plaster-dim); max-width:280px; }
+
+  /* ---------- testimonials ---------- */
+  .testimonial-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--hair); border:1px solid var(--hair); }
+  @media (max-width:820px){ .testimonial-grid{ grid-template-columns:1fr; } }
+  .testimonial-card{ background:var(--obsidian); padding:40px; }
+  .testimonial-card .stars{ font-family:'IBM Plex Mono', monospace; font-size:12px; letter-spacing:0.1em; color:var(--brass); margin-bottom:18px; }
+  .testimonial-card blockquote{ font-family:'Fraunces', serif; font-weight:400; font-size:18px; line-height:1.5; color:var(--plaster); margin-bottom:20px; }
+  .testimonial-card .testimonial-attr{ font-family:'IBM Plex Mono', monospace; font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:var(--plaster-dim); }
+
+  /* ---------- CTA banner ---------- */
+  .cta-banner{
+    position:relative; z-index:2;
+    padding:120px 0; text-align:center; min-height:560px; display:flex; align-items:center;
+    background:
+      linear-gradient(rgba(8,7,6,0.62), rgba(8,7,6,0.72)),
+      url('https://images.unsplash.com/photo-1746041890750-4b277f7bf88b?w=2400&auto=format&fit=crop&q=80&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDd8fHxlbnwwfHx8fHw%3D');
+    background-size:cover;
+    background-position:center bottom;
+    background-repeat:no-repeat;
+  }
+  .cta-banner .container{ display:flex; flex-direction:column; align-items:center; width:100%; }
+  .cta-banner .eyebrow-label{ color:var(--brass); }
+  .cta-banner h2.display{ max-width:640px; color:#ffffff; }
+  .cta-banner p.lede{ margin:0 auto; max-width:560px; color:rgba(255,255,255,0.72); }
+  .cta-banner .btn-row-static{ display:flex; gap:16px; margin-top:32px; flex-wrap:wrap; justify-content:center; }
+  @media (max-width:700px){ .cta-banner{ min-height:auto; padding:80px 0; } }
+
+  /* ---------- light-beam button (rotating gradient border) ---------- */
+  @property --gradient-angle{
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+  }
+  @keyframes border-spin{
+    from{ --gradient-angle: 0deg; }
+    to{ --gradient-angle: 360deg; }
+  }
+  .btn-lightbeam{
+    position:relative; isolation:isolate; display:inline-flex;
+    border-radius:999px; padding:1.5px;
+    background: conic-gradient(from var(--gradient-angle), transparent 0%, var(--brass) 38%, var(--brass-bright) 50%, transparent 62%, transparent 100%);
+    animation: border-spin 2.4s linear infinite;
+    box-shadow:0 0 24px -8px rgba(171,133,82,0.45);
+    transition: box-shadow 0.3s ease, transform 0.2s ease;
+  }
+  .btn-lightbeam:hover{ box-shadow:0 0 32px -6px rgba(171,133,82,0.6); transform:translateY(-1px); }
+  .btn-lightbeam:active{ transform:translateY(0) scale(0.98); }
+  .btn-lightbeam-inner{
+    position:relative; z-index:1; overflow:hidden;
+    display:inline-flex; align-items:center; gap:8px;
+    background:#ffffff;
+    color:#171512;
+    padding:15px 34px; border-radius:999px;
+    font-family:'IBM Plex Mono', monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase;
+    transition:background 0.3s ease;
+  }
+  .btn-lightbeam:hover .btn-lightbeam-inner{ background:#f5f0e8; }
+  .btn-lightbeam-inner::after{
+    content:""; position:absolute; inset:0;
+    background:radial-gradient(circle at 50% 0%, rgba(171,133,82,0.18) 0%, transparent 65%);
+    opacity:0; transition:opacity 0.4s ease; pointer-events:none;
+  }
+  .btn-lightbeam:hover .btn-lightbeam-inner::after{ opacity:1; }
+  @media (prefers-reduced-motion:reduce){
+    .btn-lightbeam{ animation:none; }
+  }
+
+  /* ---------- footer ---------- */
+  footer{
+    margin-top:0; padding:72px 48px 40px; background:var(--cream); color:var(--plaster); border-top:1px solid var(--hair);
+  }
+  @media (max-width:700px){ footer{ padding:48px 24px 32px; } }
+
+  .footer-grid{
+    display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:48px 60px;
+    margin-bottom:48px;
+  }
+  @media (max-width:820px){
+    .footer-grid{ grid-template-columns:repeat(2,1fr); }
+  }
+  @media (max-width:560px){
+    .footer-grid{ grid-template-columns:1fr; }
+  }
+
+  .footer-brand-name{ font-family:'Fraunces', serif; font-weight:600; font-size:26px; letter-spacing:0.01em; color:var(--plaster); text-transform:uppercase; }
+  .footer-brand-role{ display:block; margin-top:8px; font-family:'IBM Plex Mono', monospace; font-size:11px; font-weight:500; letter-spacing:0.1em; text-transform:uppercase; color:var(--brass-bright); }
+  .footer-brand-desc{ margin-top:20px; font-size:14px; line-height:1.75; color:var(--plaster-dim); max-width:300px; }
+
+  .footer-divider{ margin:28px 0 24px; border-top:1px solid var(--hair); max-width:300px; }
+
+  .footer-powered{ display:flex; align-items:center; gap:10px; }
+  .edge-badge{
+    flex-shrink:0; width:88px; height:50px;
+    background:#fff; border:1px solid var(--hair); border-radius:5px;
+    box-shadow:0 2px 10px rgba(23,21,18,0.06);
+    overflow:hidden; display:flex; align-items:center; justify-content:center;
+  }
+  .edge-badge img{ width:100%; height:100%; object-fit:cover; }
+
+  .footer-powered-text{ line-height:1.4; }
+  .footer-powered-title{ font-family:'Inter', sans-serif; font-weight:600; font-size:11.5px; color:var(--brass-bright); }
+  .footer-powered-nmls{ margin-top:2px; font-family:'IBM Plex Mono', monospace; font-size:9px; letter-spacing:0.04em; color:var(--plaster-dim); text-transform:uppercase; }
+
+  .footer-col h4{ font-family:'IBM Plex Mono', monospace; font-weight:600; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--brass-bright); margin-bottom:22px; }
+  .footer-col ul li{ margin-bottom:14px; }
+  .footer-col a{ font-size:14.5px; color:var(--plaster-dim); transition:color 0.2s; }
+  .footer-col a:hover{ color:var(--plaster); }
+
+  .footer-compliance-text{ font-size:13px; line-height:1.75; color:var(--plaster-dim); margin-bottom:18px; max-width:280px; }
+
+  .footer-bottom{
+    display:flex; justify-content:space-between; align-items:center;
+    font-size:12px; color:var(--plaster-dim);
+    padding-top:28px; border-top:1px solid var(--hair);
+  }
+  @media (max-width:560px){
+    .footer-bottom{ flex-direction:column; gap:16px; text-align:center; align-items:center; }
+    .footer-bottom div{ flex-direction:column; gap:12px; }
+  }
+  .footer-bottom a{ color:var(--plaster-dim); }
+  .footer-bottom a:hover{ color:var(--plaster); }
+
+  .footer-legal{ font-family:'IBM Plex Mono', monospace; letter-spacing:0.08em; }
+
+  /* ---------- page hero (interior pages) ---------- */
+  .page-hero{
+    position:relative;
+    height:100svh; min-height:640px;
+    display:flex; align-items:center;
+    padding:172px 0 72px;
+    overflow:hidden;
+    background-color:#08070a;
+    background-image:
+      linear-gradient(180deg, rgba(8,7,6,0.55) 0%, rgba(8,7,6,0.68) 55%, rgba(8,7,6,0.94) 92%, rgba(8,7,6,1) 100%),
+      url('https://images.pexels.com/photos/8293647/pexels-photo-8293647.jpeg?auto=compress&cs=tinysrgb&w=2400');
+    background-size:cover;
+    background-position:center bottom;
+    background-repeat:no-repeat;
+  }
+  @media (max-width:700px){ .page-hero{ padding:140px 0 48px; } }
+  .page-hero .container{ max-width:none; margin:0; padding:0; }
+  .page-hero .hero-text{ max-width:660px; margin-top:0; margin-left:0; padding-left:48px; }
+  @media (max-width:700px){ .page-hero .hero-text{ padding-left:24px; } }
+  .page-hero .eyebrow-label{ color:#e8c99a; }
+  .page-hero h1.display{ max-width:720px; color:#ffffff; }
+  .page-hero p.lede{ max-width:560px; margin-top:18px; color:rgba(255,255,255,0.82); }
+
+  /* ---------- about bio ---------- */
+  .about-credentials{ margin-top:16px; display:flex; flex-direction:column; gap:8px; }
+  .about-credentials li{ display:flex; gap:10px; align-items:baseline; font-size:13.5px; color:var(--plaster-dim); }
+  .about-credentials li strong{ font-family:'IBM Plex Mono', monospace; font-size:10.5px; letter-spacing:0.06em; text-transform:uppercase; color:var(--brass-bright); min-width:120px; }
+
+  /* ---------- values / why-us static grid ---------- */
+  .value-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:24px; }
+  @media (max-width:820px){ .value-grid{ grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:560px){ .value-grid{ grid-template-columns:1fr; } }
+
+  /* ---------- static service area list (non-pinned variant) ---------- */
+  .areas-wrap-static{ display:grid; grid-template-columns:1.1fr 1fr; gap:64px; align-items:center; }
+  @media (max-width:820px){ .areas-wrap-static{ grid-template-columns:1fr; gap:32px; } }
+
+  /* ---------- journey timeline (About page only) ---------- */
+  .journey-timeline{ display:flex; flex-direction:column; gap:22px; }
+  .journey-item{ display:grid; grid-template-columns:130px 1fr; gap:28px; align-items:start; }
+  .journey-year{ font-family:'IBM Plex Mono', monospace; font-size:13px; letter-spacing:0.06em; color:var(--brass-bright); padding-top:26px; }
+  .journey-box{
+    border:1px solid var(--hair);
+    border-radius:10px;
+    background:var(--cream);
+    padding:26px 30px;
+    box-shadow:0 2px 10px rgba(23,21,18,0.04);
+    transition:border-color 0.25s, box-shadow 0.25s;
+  }
+  .journey-box:hover{ border-color:var(--brass); box-shadow:0 4px 16px rgba(23,21,18,0.07); }
+  .journey-item h3{ font-family:'Fraunces', serif; font-weight:500; font-size:18px; margin-bottom:8px; color:var(--plaster); }
+  .journey-item p{ font-size:13.5px; line-height:1.65; color:var(--plaster-dim); max-width:480px; }
+  @media (max-width:560px){
+    .journey-item{ grid-template-columns:1fr; gap:10px; }
+    .journey-year{ padding-top:0; }
+    .journey-box{ padding:20px 22px; }
+  }
+
+  /* ---------- journey: dark card-grid variant ---------- */
+  .journey-dark-section{
+    position:relative;
+    background:
+      linear-gradient(rgba(8,7,6,0.82), rgba(8,7,6,0.88)),
+      url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?w=1800&auto=format&fit=crop&q=80&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzZ8fGNvbnN1bHRpbmd8ZW58MHx8MHx8fDA%3D');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+  }
+  .journey-dark-section .eyebrow-label{ color:#e8c99a; }
+  .journey-dark-section h2.display{ color:#fff; max-width:360px; }
+  .journey-dark-section p.lede{ color:rgba(255,255,255,0.62); max-width:340px; }
+
+  .journey-wrap{
+    display:grid;
+    grid-template-columns:0.85fr 1.15fr;
+    gap:56px;
+    max-width:none;
+    align-items:start;
+  }
+  .journey-intro .section-head{ margin-bottom:0; max-width:400px; }
+  .journey-intro{ position:sticky; top:120px; }
+
+  /* ---------- journey: compact 2x2 card grid ---------- */
+  .journey-points{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+  }
+  .journey-point{
+    border:1px solid rgba(255,255,255,0.14);
+    border-radius:10px;
+    background:rgba(255,255,255,0.03);
+    backdrop-filter:blur(6px);
+    -webkit-backdrop-filter:blur(6px);
+    padding:16px 18px;
+    opacity:0;
+    transform:translateY(24px);
+    transition:opacity 0.6s cubic-bezier(.16,1,.3,1), transform 0.6s cubic-bezier(.16,1,.3,1), border-color 0.25s;
+  }
+  .journey-point:hover{ border-color:rgba(232,201,154,0.4); }
+  .fade-up-section.in-view .journey-point{ opacity:1; transform:translateY(0); }
+  .journey-point:nth-child(1){ transition-delay:0.05s; }
+  .journey-point:nth-child(2){ transition-delay:0.2s; }
+  .journey-point:nth-child(3){ transition-delay:0.35s; }
+  .journey-point:nth-child(4){ transition-delay:0.5s; }
+  .journey-num{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:9px; letter-spacing:0.1em; text-transform:uppercase;
+    color:#e8c99a; display:block; margin-bottom:8px;
+  }
+  .journey-point h3{
+    font-family:'Fraunces', serif; font-weight:500; font-size:14.5px;
+    color:#fff; margin-bottom:6px; line-height:1.25;
+  }
+  .journey-point p{
+    font-size:12px; line-height:1.55; color:rgba(255,255,255,0.62);
+  }
+  @media (prefers-reduced-motion:reduce){
+    .journey-point{ opacity:1; transform:none; transition:none; }
+  }
+  @media (max-width:820px){
+    .journey-wrap{ grid-template-columns:1fr; gap:28px; }
+    .journey-intro{ position:static; }
+    .journey-points{ grid-template-columns:1fr; }
+  }
+
+  /* ---------- direct broker advantage (About page only) ---------- */
+  .advantage-wrap{ display:grid; grid-template-columns:1fr 0.9fr; gap:64px; align-items:center; }
+  @media (max-width:820px){ .advantage-wrap{ grid-template-columns:1fr; gap:32px; } }
+  .advantage-lede{ max-width:520px; margin-top:16px; font-size:15px; color:var(--plaster-dim); line-height:1.75; }
+  .advantage-grid{ display:flex; flex-direction:column; gap:48px; }
+  .advantage-card{ display:flex; gap:16px; align-items:flex-start; }
+  .advantage-check{ width:32px; height:32px; border-radius:50%; border:1.5px solid var(--brass); display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .advantage-check svg{ width:16px; height:16px; }
+  .advantage-card h3{ font-family:'Fraunces', serif; font-weight:500; font-size:16px; margin-bottom:6px; color:var(--plaster); }
+  .advantage-card p{ font-size:13.5px; line-height:1.6; color:var(--plaster-dim); }
+
+  /* ---------- advantage: pinned stage + staged card reveal + Journey overlap ----------
+     .advantage-stick-stage is a tall scroll runway (height S = 240vh). Its inner panel
+     (height V = 100vh) pins via position:sticky for the entire runway, giving the freeze.
+     While pinned, the two cards reveal one at a time (JS, based on px scrolled into the pin).
+     Journey is pulled up by margin-top:-V so its top lands exactly V above the runway's own
+     bottom edge. That means Journey stays fully off-screen (below the viewport) until the
+     runway's last V worth of scroll — at which point it slides up from the bottom and covers
+     the still-pinned panel over the course of exactly one viewport height of scroll, finishing
+     right as the pin releases. Keep S, V and Journey's margin-top consistent if you retune this:
+     idle buffer before overlap starts = S - (2 * V). */
+  .advantage-stick-stage{ position:relative; height:280vh; }
+  .advantage-stick-inner{
+    position:sticky; top:0;
+    height:100vh; min-height:640px;
+    display:flex; align-items:center;
+    overflow:hidden;
+    background:
+      linear-gradient(rgba(255,255,255,0.78), rgba(255,255,255,0.78)),
+      url('https://images.unsplash.com/photo-1738566062082-bd8126574d76?w=2400&auto=format&fit=crop&q=80&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDd8fHxlbnwwfHx8fHw%3D');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    z-index:1;
+  }
+  .advantage-card-reveal{
+    opacity:0; transform:translateY(24px);
+    transition:opacity 0.45s cubic-bezier(.16,1,.3,1), transform 0.45s cubic-bezier(.16,1,.3,1);
+  }
+  .advantage-card-reveal.is-visible{ opacity:1; transform:translateY(0); }
+
+  .journey-dark-section.journey-overlap{
+    position:relative; z-index:2;
+    margin-top:-100vh; /* must equal .advantage-stick-inner's height (V) */
+    min-height:100vh; /* content must fill V or the overlap leaves a gap before the next section */
+    display:flex; align-items:center;
+  }
+
+  @media (max-width:820px){
+    /* Below the pin breakpoint: plain stacked layout, no pin/scrub/overlap */
+    .advantage-stick-stage{ height:auto; }
+    .advantage-stick-inner{ position:static; height:auto; min-height:auto; display:block; padding:64px 0; }
+    .advantage-card-reveal{ opacity:1; transform:none; transition:none; }
+    .journey-dark-section.journey-overlap{ margin-top:0; min-height:auto; display:block; position:relative; z-index:auto; }
+  }
+  @media (prefers-reduced-motion:reduce){
+    .advantage-stick-stage{ height:auto; }
+    .advantage-stick-inner{ position:static; height:auto; min-height:auto; display:block; padding:64px 0; }
+    .advantage-card-reveal{ opacity:1; transform:none; transition:none; }
+    .journey-dark-section.journey-overlap{ margin-top:0; min-height:auto; display:block; z-index:auto; }
+  }
+
+  /* ---------- pull-quote (About page only) ---------- */
+  .pull-quote{ max-width:760px; margin:0 auto; text-align:center; }
+  .pull-quote blockquote{ font-family:'Fraunces', serif; font-weight:300; font-size:clamp(22px,2.6vw,32px); line-height:1.45; color:var(--plaster); }
+  .pull-quote .testimonial-attr{ display:block; margin-top:22px; font-family:'IBM Plex Mono', monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--plaster-dim); }
+</style>
+</head>
+<body>
+
+<!-- HEADER & NAVIGATION -->
+<header id="siteHeader">
+  <div class="left-cluster">
+    <div class="logo-block">
+      <span class="logo-name">Robin Thomas</span>
+      <span class="logo-role">Mortgage Broker & Advisor</span>
+      <span class="logo-nmls">NMLS #2453986</span>
+    </div>
+
+    <!-- Multi-Page Navigation with Dropdowns -->
+    <nav class="nav-menu">
+      <div class="nav-item">
+        <a href="index.html" class="nav-link">Home</a>
+      </div>
+      <div class="nav-item">
+        <a href="about.html" class="nav-link" aria-current="page">About</a>
+      </div>
+
+      <!-- Loan Programs Dropdown -->
+      <div class="nav-item dropdown-parent">
+        <a class="nav-link">
+          Loan Programs
+          <span class="nav-arrow"></span>
+        </a>
+        <div class="dropdown-menu">
+          <a href="loan-fha.html">FHA Loans</a>
+          <a href="loan-va.html">VA Loans</a>
+          <a href="loan-dscr.html">DSCR Loans</a>
+          <a href="loan-bank-statement.html">Bank Statement Loans</a>
+          <a href="loan-first-time-buyers.html">First-Time Buyers</a>
+          <a href="loan-refinancing.html">Refinancing</a>
+        </div>
+      </div>
+
+      <!-- Resources Dropdown -->
+      <div class="nav-item dropdown-parent">
+        <a class="nav-link">
+          Resources
+          <span class="nav-arrow"></span>
+        </a>
+        <div class="dropdown-menu">
+          <a href="resources-insights.html">Mortgage Insights</a>
+          <a href="calculator.html">Mortgage Calculator</a>
+          
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <div class="hero-text">
+      <span class="eyebrow-label reveal">About</span>
+      <h1 class="display reveal d1">The mortgage broker who works for you — not the bank.</h1>
+      <p class="lede reveal d2">I'm Robin Thomas, a licensed mortgage broker helping Houston-area buyers and homeowners navigate financing with a lender network, not a single rate sheet, behind every recommendation.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR (moved up to sit right after the hero) -->
+<section class="trust-bar trust-bar-compact">
+  <div class="container">
+    <div class="trust-grid">
+      <div class="trust-item">
+        <div class="trust-figure">10+ yrs</div>
+        <div class="trust-label">In Mortgage Lending</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-figure">120+</div>
+        <div class="trust-label">Lending Partners</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-figure">500+</div>
+        <div class="trust-label">Families Financed</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-figure trust-figure-nmls">NMLS #2453986</div>
+        <div class="trust-label">Licensed Broker</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT / BIO -->
+<section class="section section-fit fade-up-section">
+  <div class="container">
+    <div class="about-teaser">
+      <img class="about-portrait" src="owner.png" alt="Robin Thomas — Headshot">
+      <div class="about-copy">
+        <span class="eyebrow-label">Meet Robin Thomas</span>
+        <h2 class="display" style="margin-bottom:16px;">Mortgage guidance rooted in Houston, built on trust.</h2>
+        <p>For over a decade, I've helped Houston-area families and investors get financed — from a first apartment-to-homeowner jump to complex investment property portfolios. I started SmartNest Mortgage because too many buyers were getting a single rate quote and calling it their only option.</p>
+        <p>As a licensed mortgage broker, I'm not a loan officer at one bank. I work across a network of 120+ lending partners to compare programs, rates, and terms, then match you with the option that actually fits your income, timeline, and goals — explained in plain language, at every step.</p>
+        <ul class="about-credentials">
+          <li><strong>License</strong> NMLS #2453986</li>
+          <li><strong>Focus</strong> FHA · VA · Conventional · Jumbo · DSCR · Bank Statement</li>
+          <li><strong>Service Area</strong> Houston, Sugar Land, Pearland, Missouri City, Stafford, TX</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="advantage-stick-stage" id="advantageStage">
+  <div class="advantage-stick-inner">
+    <div class="container">
+      <div class="advantage-wrap">
+        <div>
+          <div class="section-head" style="margin-bottom:0;">
+            <span class="eyebrow-label">Why It Matters</span>
+            <h2 class="display">Direct Broker Advantage</h2>
+          </div>
+          <p class="advantage-lede">As an independent licensed mortgage broker, I function as a direct advisor rather than a rigid retail bank. I do not work for a single retail institution; <strong>I work directly for you</strong>.</p>
+          <p class="advantage-lede" style="margin-top:16px;">I shop, compare, and negotiate across a wide lender network to secure competitive rates and terms suited to your situation — with the flexibility a single-bank loan officer doesn't have.</p>
+          <p class="advantage-lede" style="margin-top:16px; font-family:'IBM Plex Mono', monospace; font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:var(--brass-bright);">120+ Lenders &nbsp;·&nbsp; 500+ Families Financed &nbsp;·&nbsp; NMLS #2453986</p>
+        </div>
+        <div class="advantage-grid">
+          <div class="advantage-card advantage-card-reveal">
+            <div class="advantage-check">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#8a6a3f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+            <div>
+              <h3>120+ Lender Network</h3>
+              <p>Broad access ensures customized loan structures.</p>
+            </div>
+          </div>
+          <div class="advantage-card advantage-card-reveal">
+            <div class="advantage-check">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#8a6a3f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+            <div>
+              <h3>Competitive Terms</h3>
+              <p>Programs compared side by side, not a single rate sheet.</p>
+            </div>
+          </div>
+          <div class="advantage-card advantage-card-reveal">
+            <div class="advantage-check">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#8a6a3f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+            <div>
+              <h3>Personalized Guidance</h3>
+              <p>Every file reviewed by me directly — no call-center hand-offs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY (slides up and overlaps the frozen Advantage panel above) -->
+<section class="section journey-dark-section journey-overlap fade-up-section">
+  <div class="container">
+    <div class="journey-wrap">
+      <div class="journey-intro">
+        <div class="section-head">
+          <span class="eyebrow-label">My Journey</span>
+          <h2 class="display">How I ended up on the buyer's side of the table.</h2>
+          <p class="lede">A quick look at the path from loan officer to independent broker — and why I made the switch.</p>
+        </div>
+      </div>
+      <div class="journey-points">
+        <div class="journey-point">
+          <span class="journey-num">01 / 2013</span>
+          <h3>Started in Lending</h3>
+          <p>Began my career as a loan officer, working directly with one bank's products and rate sheet — and seeing firsthand how limiting that could be for buyers.</p>
+        </div>
+        <div class="journey-point">
+          <span class="journey-num">02 / 2016</span>
+          <h3>Went Independent</h3>
+          <p>Became a licensed mortgage broker so I could shop rates and programs across multiple lenders instead of offering just one institution's terms.</p>
+        </div>
+        <div class="journey-point">
+          <span class="journey-num">03 / 2019</span>
+          <h3>Founded SmartNest Mortgage</h3>
+          <p>Built a brokerage focused on plain-language guidance for Houston-area buyers, refinancers, and investors — no jargon, no pressure.</p>
+        </div>
+        <div class="journey-point">
+          <span class="journey-num">04 / Today</span>
+          <h3>500+ Families Financed</h3>
+          <p>Still hands-on with every file, still comparing across a growing lender network for each client's specific situation.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PHILOSOPHY / PULL-QUOTE -->
+<section class="section fade-up-section">
+  <div class="container">
+    <div class="pull-quote">
+      <blockquote>"My job isn't to sell you a loan. It's to make sure you understand every option you actually have, and to be honest when one doesn't make sense for you."</blockquote>
+      <span class="testimonial-attr">— Robin Thomas, Founder, SmartNest Mortgage</span>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <span class="footer-brand-name">Robin Thomas</span>
+        <span class="footer-brand-role">Mortgage Broker & Advisor</span>
+        <p class="footer-brand-desc">Robin Thomas is a registered independent mortgage broker. We connect clients with mortgage programs from leading institutional lenders.</p>
+        <div class="footer-divider"></div>
+        <div class="footer-powered">
+          <div class="edge-badge">
+            <img src="finance-logo.png" alt="Edge Home Finance, LLC">
+          </div>
+          <div class="footer-powered-text">
+            <div class="footer-powered-title">Powered by Edge Home Finance, LLC</div>
+            <div class="footer-powered-nmls">Company NMLS #891464</div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Mortgage Programs</h4>
+        <ul>
+          <li><a href="loan-fha.html">FHA Loans</a></li>
+          <li><a href="loan-va.html">VA Loans</a></li>
+          <li><a href="loan-dscr.html">DSCR Investor Loans</a></li>
+          <li><a href="loan-bank-statement.html">Bank Statement Loans</a></li>
+          <li><a href="loan-first-time-buyers.html">First Time Home Buyer</a></li>
+          <li><a href="loan-refinancing.html">Refinance Houston</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Compliance & Licensing</h4>
+        <p class="footer-compliance-text">*All loan approvals are subject to underwriting criteria, credit review, and property appraisal. This is not a commitment to lend.</p>
+        <p class="footer-compliance-text">Robin Thomas operates strictly as an independent origination broker. Personal NMLS #2453986.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p style="font-size:12px;">© <span id="year"></span> Robin Thomas Mortgage Broker. NMLS #2453986. All rights reserved.</p>
+      <div style="display:flex; gap:32px; align-items:center;">
+        <a href="#" style="font-size:12px; text-decoration:none;">Privacy Policy</a>
+        <a href="#" style="font-size:12px; text-decoration:none;">Terms of Service</a>
+        <a href="#" style="font-size:12px; text-decoration:none;">Lending Disclosures</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // header scroll state
+  (function(){
+    var header = document.getElementById('siteHeader');
+    function onScroll(){
+      if (window.scrollY > 12) header.classList.add('scrolled');
+      else header.classList.remove('scrolled');
+    }
+    document.addEventListener('scroll', onScroll);
+    onScroll();
+  })();
+
+  // footer year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // ---------- smooth fade-up reveal on scroll (top to bottom) ----------
+  (function(){
+    var targets = Array.prototype.slice.call(document.querySelectorAll('.fade-up-section'));
+    if (!targets.length) return;
+
+    if (typeof IntersectionObserver === 'undefined') {
+      targets.forEach(function(el){ el.classList.add('in-view'); });
+      return;
+    }
+
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
+
+    targets.forEach(function(el){ observer.observe(el); });
+  })();
+
+  // ---------- advantage stage: staggered card reveal while pinned ----------
+  (function(){
+    var stage = document.getElementById('advantageStage');
+    if (!stage) return;
+
+    var cards = Array.prototype.slice.call(stage.querySelectorAll('.advantage-card-reveal'));
+    if (!cards.length) return;
+
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var isMobile = window.matchMedia && window.matchMedia('(max-width: 820px)').matches;
+    if (reduceMotion || isMobile) {
+      cards.forEach(function(c){ c.classList.add('is-visible'); });
+      return;
+    }
+
+    // Each card becomes visible once the user has scrolled this many vh into the
+    // pinned stage. Keep these comfortably less than the idle buffer (S - 2*V in the
+    // CSS above, currently 40vh) so both cards are done well before Journey starts overlapping.
+    var revealPointsVh = [10, 20, 32];
+
+    var ticking = false;
+
+    function updateReveal(){
+      ticking = false;
+      var rect = stage.getBoundingClientRect();
+      var scrolledIntoPin = 0 - rect.top; // px scrolled past the stage's top edge
+      var vh = window.innerHeight / 100;
+
+      cards.forEach(function(card, i){
+        var thresholdPx = revealPointsVh[i] * vh;
+        if (scrolledIntoPin >= thresholdPx) card.classList.add('is-visible');
+        else card.classList.remove('is-visible');
+      });
+    }
+
+    function onScroll(){
+      if (!ticking) {
+        window.requestAnimationFrame(updateReveal);
+        ticking = true;
+      }
+    }
+
+    document.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    updateReveal();
+  })();
+
+
+</script>
+
+</body>
+</html>
